@@ -110,7 +110,17 @@ Techniques listed by the LetsDefend scenario:
 
 ## 9. Evidence
 
-Original LetsDefend dashboard and investigation screenshots are maintained alongside this report.
+### SIEM Alert Dashboard
+
+![SIEM Alert Dashboard](siem-alert-dashboard.png)
+
+### Phishing Investigation
+
+![Phishing Investigation](phishing-investigation.png)
+
+### Playbook Results
+
+![Playbook Results](playbook-results.png)
 
 ## 10. Lab Reference
 
